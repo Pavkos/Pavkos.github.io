@@ -22,7 +22,7 @@
 <main>
 <article lang="ru"><nav><a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=ru">Поддержка</a><a href="?lang=ru">Приватность</a><a href="?lang=ru" lang="ru" hreflang="ru" aria-current="true">Русский</a><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=kk" lang="kk" hreflang="kk">Қазақша</a></nav>
 <h1>Приватность в Тауға</h1>
-<p>Обновлено 18 декабря 2026 года. Разработчик: Pavel Korkodinov. Связь: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
+<p>Обновлено 31 декабря 2026 года. Разработчик: Pavel Korkodinov. Связь: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
 <p>Тауға помогает выбрать прогулку или поход рядом с городом. Учётная запись не нужна. В приложении нет рекламных и аналитических SDK, отслеживания для рекламы и продажи данных.</p>
 <h2>Что остаётся в телефоне</h2>
 <p>Выбранный город, настройки, штампы походов, достижения, контрольный срок и данные SOS хранятся в приложении. Данные для спасателей не отправляются разработчику. Уведомления формируются на устройстве. Удаление приложения удаляет его локальные данные; системные резервные копии управляются настройками Apple.</p>
@@ -40,13 +40,13 @@
 <h2>Страница политики</h2>
 <p>Эту страницу размещает GitHub Pages. При открытии страницы GitHub может записать IP-адрес для защиты сервиса. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Политика GitHub</a>.</p>
 <h2>Внешние сервисы</h2>
-<p>Прогноз запрашивается у Open-Meteo по координатам выбранного города и зон маршрута. Данные воздуха — у Open-Meteo/CAMS и Sensor.Community. Эти запросы не содержат твоё имя или SOS-профиль; сервисы получают технические данные соединения. Карты Apple и открываемые тобой приложения такси, карт, расписаний и сайты источников работают по своим политикам. При открытии ссылки им могут передаваться выбранная точка или маршрут.</p>
+<p>Прогноз запрашивается у Open-Meteo по координатам выбранного города и зон маршрута. Данные о воздухе берём у AirGradient, Sensor.Community и Open-Meteo/CAMS. Для этого запрашиваем данные по центру выбранного города или по территории вокруг него. Для истории замеров отправляем AirGradient номера датчиков и период, а для определения высоты передаём Open-Meteo координаты датчиков. В этих запросах нет координат твоего телефона. Виджет запрашивает у AirGradient свежие замеры по одной и той же территории вокруг Алматы. Обычно он запрашивает обновление через час, а при ошибке может повторить попытку через полчаса. Эти запросы не содержат твоё имя или SOS-профиль; сервисы получают технические данные соединения. Карты Apple и открываемые тобой приложения такси, карт, расписаний и сайты источников работают по своим политикам. При открытии ссылки им могут передаваться выбранная точка или маршрут.</p>
 <h2>Твои настройки</h2>
 <p>Отзыв отправлять необязательно. Разрешения на геопозицию и уведомления можно отозвать в настройках iOS. Для вопросов о данных используй <a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=ru">поддержку Тауға</a>.</p>
 </article>
 <article lang="en"><nav><a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=en">Support</a><a href="?lang=en">Privacy</a><a href="?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="?lang=en" lang="en" hreflang="en" aria-current="true">English</a><a href="?lang=kk" lang="kk" hreflang="kk">Қазақша</a></nav>
 <h1>Privacy in Tauga</h1>
-<p>Updated December 18, 2026. Developer: Pavel Korkodinov. Contact: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
+<p>Updated December 31, 2026. Developer: Pavel Korkodinov. Contact: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
 <p>Tauga helps you pick a walk or a hike near the city. No account is needed. The app has no advertising or analytics SDKs, no tracking for ads and no sale of data.</p>
 <h2>What stays on the phone</h2>
 <p>The city you chose, the settings, hike stamps, achievements, the return deadline and SOS details are kept in the app. The details for rescuers are not sent to the developer. Notifications are created on the device. Deleting the app deletes its local data; system backups are controlled by your Apple settings.</p>
@@ -64,13 +64,13 @@
 <h2>The policy page</h2>
 <p>This page is hosted by GitHub Pages. When you open it, GitHub may log your IP address to protect the service. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s policy</a>.</p>
 <h2>External services</h2>
-<p>The forecast is requested from Open-Meteo by the coordinates of the chosen city and of the route’s zones. Air data comes from Open-Meteo/CAMS and Sensor.Community. These requests do not contain your name or SOS profile; the services receive technical connection data. Apple Maps and the taxi, map and timetable apps and source websites that you open work under their own policies. When you open a link, the chosen point or route may be passed to them.</p>
+<p>The forecast is requested from Open-Meteo by the coordinates of the chosen city and of the route’s zones. Air quality data comes from AirGradient, Sensor.Community and Open-Meteo/CAMS. We request data for the centre of the selected city or the surrounding area. To get past readings, we send sensor IDs and a time range to AirGradient. To find the sensors’ elevation, we send their coordinates to Open-Meteo. These requests do not include your phone’s location. The widget requests current readings from AirGradient for the same area around Almaty for everyone. It usually requests a refresh after an hour and may retry after 30 minutes if a request fails. These requests do not contain your name or SOS profile; the services receive technical connection data. Apple Maps and the taxi, map and timetable apps and source websites that you open work under their own policies. When you open a link, the chosen point or route may be passed to them.</p>
 <h2>Your settings</h2>
 <p>Sending feedback is optional. You can withdraw the permissions for location and notifications in iOS Settings. For questions about data, use <a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=en">Tauga support</a>.</p>
 </article>
 <article lang="kk"><nav><a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=kk">Қолдау</a><a href="?lang=kk">Құпиялық</a><a href="?lang=ru" lang="ru" hreflang="ru">Русский</a><a href="?lang=en" lang="en" hreflang="en">English</a><a href="?lang=kk" lang="kk" hreflang="kk" aria-current="true">Қазақша</a></nav>
 <h1>Тауға қолданбасындағы құпиялық</h1>
-<p>2026 жылғы 18 желтоқсанда жаңартылды. Әзірлеуші: Pavel Korkodinov. Байланыс: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
+<p>2026 жылғы 31 желтоқсанда жаңартылды. Әзірлеуші: Pavel Korkodinov. Байланыс: <a href="mailto:ikorkod@gmail.com">ikorkod@gmail.com</a>.</p>
 <p>Тауға қала маңындағы серуенді немесе жорықты таңдауға көмектеседі. Тіркелгі керек емес. Қолданбада жарнама мен аналитика SDK-лары, жарнама үшін бақылау және деректерді сату жоқ.</p>
 <h2>Телефонда не қалады</h2>
 <p>Таңдалған қала, баптаулар, жорық мөрлері, жетістіктер, қайту мерзімі және SOS деректері қолданбада сақталады. Құтқарушыларға арналған деректер әзірлеушіге жіберілмейді. Хабарландырулар құрылғының өзінде жасалады. Қолданбаны жойғанда оның телефондағы деректері де жойылады; жүйелік сақтық көшірмелер Apple баптауларымен басқарылады.</p>
@@ -88,7 +88,7 @@
 <h2>Саясат беті</h2>
 <p>Бұл бет GitHub Pages сервисінде орналасқан. Бетті ашқанда GitHub сервисті қорғау үшін IP-мекенжайды жазып алуы мүмкін. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub саясаты</a>.</p>
 <h2>Сыртқы сервистер</h2>
-<p>Болжам Open-Meteo сервисінен таңдалған қала мен маршрут аймақтарының координаталары бойынша сұралады. Ауа деректері Open-Meteo/CAMS және Sensor.Community сервистерінен алынады. Бұл сұрауларда сенің атың мен SOS профилің болмайды; сервистер қосылымның техникалық деректерін алады. Apple Maps және сен ашатын такси, карта, кесте қолданбалары мен дереккөз сайттары өз саясаттарымен жұмыс істейді. Сілтемені ашқанда оларға таңдалған нүкте немесе маршрут берілуі мүмкін.</p>
+<p>Болжам Open-Meteo сервисінен таңдалған қала мен маршрут аймақтарының координаталары бойынша сұралады. Ауа сапасы туралы деректерді AirGradient, Sensor.Community және Open-Meteo/CAMS сервистерінен аламыз. Деректерді таңдалған қаланың орталығы немесе оның айналасы бойынша сұратамыз. Бұрынғы өлшемдерді алу үшін AirGradient сервисіне датчиктердің нөмірлері мен уақыт аралығын, ал олардың биіктігін анықтау үшін Open-Meteo сервисіне датчиктердің координаталарын жібереміз. Бұл сұрауларда телефоныңның координаталары жоқ. Виджет AirGradient сервисінен Алматы маңындағы барлығына бірдей аумақтың соңғы өлшемдерін сұратады. Әдетте ол деректерді бір сағаттан кейін жаңартуды сұрайды. Қате шықса, жарты сағаттан кейін қайталап көруі мүмкін. Бұл сұрауларда сенің атың мен SOS профилің болмайды; сервистер қосылымның техникалық деректерін алады. Apple Maps және сен ашатын такси, карта, кесте қолданбалары мен дереккөз сайттары өз саясаттарымен жұмыс істейді. Сілтемені ашқанда оларға таңдалған нүкте немесе маршрут берілуі мүмкін.</p>
 <h2>Сенің баптауларың</h2>
 <p>Пікір жіберу міндетті емес. Геолокация мен хабарландыруларға берген рұқсатты iOS баптауларынан қайтарып алуға болады. Деректер туралы сұрақтарың болса, <a href="https://tauga-feedback.ikorkod.workers.dev/support?lang=kk">Тауға қолдау қызметіне</a> жаз.</p>
 </article>
