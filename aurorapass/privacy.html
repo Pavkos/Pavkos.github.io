@@ -19,26 +19,37 @@
   <main>
     <article class="panel">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: June 4, 2026</p>
+      <p class="muted">Last updated: January 2, 2027</p>
       <p>This Privacy Policy explains how Aurora Pass handles information when you use the iOS, iPadOS, and watchOS app.</p>
 
       <h2>Information You Choose to Provide</h2>
       <p><strong>Saved observing spots.</strong> If you use your location or add spots manually, the app stores spot names and coordinates so it can calculate aurora visibility for those places.</p>
       <p><strong>Journal entries and photos.</strong> If you log sightings or attach selected photos, those notes, dates, locations, Kp values, and photo data are stored in the app journal.</p>
-      <p><strong>Settings and alerts.</strong> Alert profile, quiet-hour settings, premium state, and related app preferences may be stored so the app can schedule local notifications.</p>
+      <p><strong>Settings and alerts.</strong> Aurora Pass saves your alert profile and quiet hours on your device. Viewing alerts can also use our notification service, described below.</p>
       <p><strong>Support messages.</strong> If you contact support, we process the information you choose to send.</p>
 
       <h2>How Information Is Stored</h2>
-      <p>Aurora Pass stores app data on your device. When iCloud is enabled for the app, Apple CloudKit may sync your saved spots, journal entries, photos, and settings through your private iCloud database. We do not operate a custom user-content server for Aurora Pass.</p>
+      <p>Aurora Pass stores your observing spots and journal on your device. If you enable iCloud for Aurora Pass, Apple CloudKit may sync your saved spots, journal entries, photos and settings through your private iCloud database. Our alert and analytics services use Supabase. Neither receives your journal text or photo files.</p>
+
+    <h2>Viewing Alerts</h2>
+    <p>When you allow viewing alerts, the app sends our server the Apple push notification token for this device, the name and precise coordinates of your primary observing spot, your alert profile, quiet hours, time zone, language and region settings, app version, Pro status and a random installation ID. This also applies to a spot you enter manually. A local trial reminder alone does not register a spot.</p>
+    <p>We use these details to check conditions at your spot and decide when and where to send alerts. Apple delivers the notification, which may include your spot name. We record the time, reason and delivery result of an alert attempt to avoid duplicates and investigate failures.</p>
+
+    <h2>Product Analytics</h2>
+    <p>The app sends usage events separately, even if viewing alerts are off. We use them to understand which features people use and where purchases or other actions fail. Examples include opening a screen, choosing GPS or manual entry, selecting an alert profile, recording a brightness level or photo count, and the result of a purchase. Events can include a transaction reference, Pro status, time, app and system versions, language and region. Events use the same random installation ID as viewing alerts, so we can link the two records. The ID is stored in the device keychain and may survive reinstallation.</p>
+
+    <h2>Retention and Deletion</h2>
+    <p>A new registration for the same Apple token updates the previous details. There is currently no set automatic deletion period for registrations, delivery logs or analytics events. Turning off notifications in iOS stops alerts on your device. It does not erase server records. A disabled registration may remain on the server.</p>
+    <p>To request deletion of your alert registration, delivery history or analytics records, email <a href="mailto:ikorkodinov@gmail.com">ikorkodinov@gmail.com</a> and tell us which records you want removed. We may need more information to locate them. Please do not send a precise location or a photo. If you want viewing alerts to stay off, turn off notifications for Aurora Pass in iOS Settings.</p>
 
       <h2>Location and Photos</h2>
       <p>Location access is used to create an observing spot and forecast nearby sky conditions. Photo library access is used only when you choose photos to attach to a sighting. You can change these permissions in iOS Settings at any time.</p>
 
       <h2>Purchases</h2>
-      <p>Premium purchases are processed by Apple through StoreKit. We do not receive or store your payment card number.</p>
+      <p>Apple processes purchases through StoreKit. We use RevenueCat to manage subscriptions and check access to Pro. This may involve purchase references and subscription status. We do not receive or store your payment card number.</p>
 
       <h2>External Data Services</h2>
-      <p>The app requests public space-weather and weather data from services such as NOAA SWPC, Open-Meteo, and GFZ Potsdam. These requests are used to provide forecasts and scoring.</p>
+      <p>We use space weather data from NOAA SWPC and GFZ Potsdam. For cloud forecasts, the app requests a grid cell rounded to 0.1° from our server. The server uses MET Norway for cloud data. The separate viewing alert registration described above sends the precise coordinates of your primary spot.</p>
 
       <h2>Tracking and Advertising</h2>
       <p>We do not sell personal information and do not use Aurora Pass data to track you across apps or websites owned by other companies for advertising purposes.</p>
